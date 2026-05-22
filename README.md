@@ -1,0 +1,2 @@
+# devina
+biodata diri
